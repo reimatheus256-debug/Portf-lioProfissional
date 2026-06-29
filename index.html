@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matheus Teixeira </title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+  <div class="navegacao">
+    <div class="caixa">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+
+  <!-- INÍCIO -->
+  <div class="inicio" id="inicio">
+    <div class="caixa">
+      <h1> Matheus Teixeira </h1>
+      <p> > Meu Portfólio < </p>
+      <a href="#contato" class="botao">Entre em contato</a>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <div class="sobre" id="sobre">
+    <div class="caixa">
+      <h2>Sobre mim</h2>
+      <div class="conteudo">
+        <div class="foto"> <img src="img/Minha foto.png" alt=""></div>
+        <div class="texto">
+          <p>Me chamo Matheus Teixeira Gomes, tenho 18 anos e sou de Santa Carmen, MT</p>
+          <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+          <div class="dados">
+            <div class="dado"><span>Localização</span>Santa Carmen, MT</div>
+            <div class="dado"><span>Idiomas</span>Português</div>
+            <div class="dado"><span>Formação</span>1° Semestre - ADS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIÊNCIA -->
+  <div class="experiencia" id="experiencia">
+    <div class="caixa">
+      <p class="rotulo">Trajetória</p>
+      <h2>Experiência</h2>
+
+      <div class="item">
+        <span class="periodo">Fevereiro de 2026 – Atual</span>
+        <div>
+          <p class="cargo">Sipal Agronegócio </p>
+          <p class="empresa">Assistente Administrativo</p>
+          <p class="descricao">- Suporte às rotinas administrativas da empresa
+            <br> <br> - Organização de documentos, controle de planilhas, atendimento, arquivamento de informações 
+            <br> <br> - Apoio aos processos internos, contribuindo para a organização e eficiência do setor. </p>
+          
+        </div>
+      </div>
+
+  <!-- CONTATO -->
+  <div class="contato" id="contato">
+    <div class="caixa">
+      <p class="rotulo">Fale comigo</p>
+      <h2>Contato</h2>
+      <div class="grade">
+
+        <div class="linha">
+          <h3>E-mail</h3>
+          <a target="_blank">reimatheus256@gmail.com </a>
+        </div>
+
+        <div class="linha">
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/matheus-rei-a2811841a/" target="_blank">linkedin.com/matheus-rei</a>
+        </div>
+
+        <div class="linha">
+          <h3>GitHub</h3>
+          <a href="https://github.com/reimatheus256-debug" target="_blank">github.com/reimatheus256</a>
+        </div>
+
+        <div class="linha">
+          <h3>Telefone / WhatsApp</h3>
+          <p>+55 65 9355-6236</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <section id="sessao-api">
+        <div class="container">
+            <div class="bloco-principal">
+                <h2 class="titulo-api">Consulta DDD</h2>
+                <div>
+                    <input type="text" id="inputDDD" placeholder="Digite o DDD">
+                    <button class="btn-DDD" id="btn-DDD">Consultar</button>
+                    <div id="respostaDDD"></div>
+                </div>
+            </div>
+
+            <div class="bloco-principal">
+                <h2 class="titulo-api">Consulta CEP</h2>
+                <div>
+                    <input type="text" id="inputCEP" placeholder="Digite o CEP">
+                    <button class="btn-CEP" id="btn-CEP">Consultar</button>
+                    <div id="respostaCEP"></div>
+                </div>
+            </div>
+
+            <div class="bloco-principal">
+                <h2 class="titulo-api">Consulta CNPJ</h2>
+                <div>
+                    <input type="text" id="inputCNPJ" placeholder="Digite o CNPJ (apenas números)">
+                    <button class="btn-CNPJ" id="btn-CNPJ">Consultar</button>
+                    <div id="respostaCNPJ"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+  <div class="rodape">
+    <div class="caixa">
+      <p>Feito por <strong> Matheus Teixeira </strong></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

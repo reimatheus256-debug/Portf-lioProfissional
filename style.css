@@ -1,0 +1,260 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #f2f5f0;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #3a5c35;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.caixa {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.navegacao {
+  background-color: #3a5c35;
+  position: sticky;
+  top: 0;
+}
+
+.navegacao .caixa {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.navegacao a {
+  color: #cce0c8;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navegacao a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+.inicio {
+  padding: 80px 0 60px;
+  border-bottom: 1px solid #c4d4c0;
+}
+
+.inicio h1 {
+  font-size: 52px;
+  color: #2b4a26;
+  margin-bottom: 8px;
+  line-height: 1.1;
+}
+
+
+.inicio p {
+  font-size: 16px;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.inicio .botao {
+  background-color: #3a5c35;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 12px 28px;
+  border: 2px solid #3a5c35;
+  display: inline-block;
+}
+
+.inicio .botao:hover {
+  background-color: transparent;
+  color: #3a5c35;
+  text-decoration: none;
+}
+
+.sobre {
+  padding: 60px 0;
+  border-bottom: 1px solid #c4d4c0;
+}
+
+.sobre h2 {
+  font-size: 28px;
+  color: #2b4a26;
+  margin-bottom: 6px;
+}
+
+.sobre .conteudo {
+  display: flex;
+  gap: 36px;
+  align-items: flex-start;
+}
+
+.sobre .foto {
+  width: 140px;
+  height: 140px;
+  background-color: #dce8d8;
+  border: 1px solid #b0c8aa;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #666;
+  text-align: center;
+}
+
+.sobre .texto p {
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.sobre .dados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 36px;
+  margin-top: 16px;
+}
+
+.sobre .dado {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #333;
+}
+
+.sobre .dado span {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #5a8055;
+  margin-bottom: 2px;
+}
+
+.experiencia {
+  padding: 60px 0;
+  border-bottom: 1px solid #c4d4c0;
+}
+
+.experiencia h2 {
+  font-size: 28px;
+  color: #2b4a26;
+  margin-bottom: 6px;
+}
+
+.experiencia .rotulo {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #7aaa72;
+  margin-bottom: 24px;
+}
+
+.experiencia .item {
+  display: flex;
+  gap: 30px;
+  padding: 24px 0;
+  border-top: 1px solid #c4d4c0;
+}
+
+.experiencia .item:last-child {
+  border-bottom: 1px solid #c4d4c0;
+}
+
+.experiencia .periodo {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #666;
+  min-width: 110px;
+  padding-top: 4px;
+}
+
+.experiencia .cargo {
+  font-size: 15px;
+  font-weight: bold;
+  color: #2b4a26;
+  margin-bottom: 4px;
+}
+
+.experiencia .empresa {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #5a8055;
+  margin-bottom: 8px;
+}
+
+.experiencia .descricao {
+  font-size: 14px;
+  color: #555;
+}
+
+.contato {
+  padding: 60px 0;
+}
+
+.contato h2 {
+  font-size: 28px;
+  color: #2b4a26;
+  margin-bottom: 6px;
+}
+
+.contato .rotulo {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #7aaa72;
+  margin-bottom: 24px;
+}
+
+.contato .grade {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.contato .linha {
+  min-width: 180px;
+}
+
+.contato .linha h3 {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #5a8055;
+  margin-bottom: 4px;
+  font-weight: normal;
+}
+
+.contato .linha p,
+.contato .linha a {
+  font-size: 15px;
+  color: #333;
+}
+
+
+
+.rodape {
+  padding: 24px 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #888;
+}
